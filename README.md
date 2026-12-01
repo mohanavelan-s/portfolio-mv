@@ -3,7 +3,9 @@
 Personal engineering portfolio of Mohanavelan S. Full-stack applications, AI/ML models, offline-first systems, and automation platforms.
 
 - **Production Domain**: `https://mvdev.in`
+- **Repository**: `https://github.com/mohanavelan-s/portfolio-mv`
 - **Frontend Stack**: React 19, TypeScript, Vite, Tailwind CSS, Motion
+- **SEO & Discovery**: Build-time static route pre-rendering (`scripts/generate-static-pages.ts`), XML sitemap, `robots.txt`, and Schema.org JSON-LD
 - **Serverless API**: Vercel Serverless Functions (Node.js runtime)
 - **Email Delivery**: Resend Node.js SDK
 
