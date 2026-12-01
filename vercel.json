@@ -1,0 +1,127 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.mvdev.in"
+        }
+      ],
+      "destination": "https://mvdev.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mohanavelan-s-portfolio.vercel.app"
+        }
+      ],
+      "destination": "https://mvdev.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mohanavelan-s-portfolio-mohanavelan2006-3602s-projects.vercel.app"
+        }
+      ],
+      "destination": "https://mvdev.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/placeprep",
+      "destination": "/projects/placeprep",
+      "permanent": true
+    },
+    {
+      "source": "/airox",
+      "destination": "/projects/airox",
+      "permanent": true
+    },
+    {
+      "source": "/zero-hour",
+      "destination": "/projects/zero-hour",
+      "permanent": true
+    },
+    {
+      "source": "/streak",
+      "destination": "/projects/streak",
+      "permanent": true
+    },
+    {
+      "source": "/new-digital-studio",
+      "destination": "/projects/new-digital-studio",
+      "permanent": true
+    },
+    {
+      "source": "/ai-ml",
+      "destination": "/projects/ai-ml",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!api/.*).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

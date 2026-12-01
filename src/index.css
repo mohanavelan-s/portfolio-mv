@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #292828;
+  --paper: #f8f8f7;
+  --band: #eeeeed;
+  --pad: 5.45vw;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  background-color: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--paper);
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+/* Slide structure */
+.slide-section {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5.5vh var(--pad) 5.5vh;
+  overflow: hidden;
+  background-color: var(--paper);
+}
+
+/* Image Card Styling & Hover Scale Animations */
+.image-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #e8e8e7;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+  cursor: pointer;
+}
+
+.image-card:hover {
+  transform: translateY(-4px) scale(1.018);
+  box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.image-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: border-color 0.3s ease;
+}
+
+.image-card:hover::after {
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.image-card:hover img {
+  transform: scale(1.04);
+}
+
+/* Kicker styling */
+.kicker-tag {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #555453;
+  text-transform: none;
+}
+
+/* Footer strip for the very last section */
+.footer-strip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4.8vh;
+  min-height: 38px;
+  background: var(--band);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--pad);
+  font-size: 11px;
+  color: #4a4948;
+  border-top: 1px solid #e2e2e1;
+}
+
+.footer-strip a {
+  transition: opacity 0.2s;
+}
+
+.footer-strip a:hover {
+  opacity: 0.6;
+}
+
+/* Progress bar */
+.progress-container {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.progress-bar {
+  height: 100%;
+  background: #252525;
+  transform-origin: left;
+  transition: width 0.1s ease-out;
+}
