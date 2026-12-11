@@ -87,7 +87,7 @@ export const SelectedWorkSection: React.FC = () => {
 
                 {/* Tech Chips */}
                 <div className="flex flex-wrap gap-1.5 mb-8">
-                  {project.techStack.flatMap((ts) => ts.skills).slice(0, 5).map((tech) => (
+                  {(project.cardSkills || project.techStack.flatMap((ts) => ts.skills)).slice(0, 5).map((tech) => (
                     <span
                       key={tech}
                       className="px-2.5 py-1 rounded-md bg-[#eeeeed] text-[#444] text-[11px] font-medium"

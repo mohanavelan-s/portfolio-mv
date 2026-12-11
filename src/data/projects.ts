@@ -85,6 +85,7 @@ export interface ProjectItem {
     category: string;
     skills: string[];
   }[];
+  cardSkills?: string[];
   deployment: {
     frontend: string;
     backend: string;
@@ -251,6 +252,7 @@ export const PROJECTS: ProjectItem[] = [
         skills: ['Vercel', 'Railway', 'Razorpay', 'Git']
       }
     ],
+    cardSkills: ['Spring Boot', 'Android APK', 'Tailwind CSS', 'Vite', 'Lucide React'],
     deployment: {
       frontend: 'Vercel Edge Global Network & Android APK Build',
       backend: 'Railway (Java 21 / Spring Boot 3.3.4 Container)',
