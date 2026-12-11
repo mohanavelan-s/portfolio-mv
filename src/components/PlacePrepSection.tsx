@@ -50,7 +50,7 @@ export const PlacePrepSection: React.FC = () => {
             {/* Top background translucent / lightened card */}
             <div className="w-full max-w-[760px] aspect-[1768/889] rounded-[24px] overflow-hidden opacity-40 filter contrast-125 brightness-150 -mb-28 mr-4 hidden sm:block border border-black/5 bg-[#e8e8e7]">
               <img
-                src="/assets/placeprep.png"
+                src="/assets/placeprep.jpg"
                 alt=""
                 className="w-full h-full object-contain object-center filter invert"
               />
@@ -59,7 +59,7 @@ export const PlacePrepSection: React.FC = () => {
             {/* Foreground main card with full uncropped PlacePrep image */}
             <div className="image-card w-full max-w-[760px] aspect-[1768/889] rounded-[24px] overflow-hidden relative shadow-2xl z-10 bg-[#121212]">
               <img
-                src="/assets/placeprep.png"
+                src="/assets/placeprep.jpg"
                 alt="PlacePrep placement preparation platform"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-contain object-center"

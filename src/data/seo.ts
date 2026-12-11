@@ -266,7 +266,7 @@ export const PROJECT_SEO_CONFIGS: Record<string, {
   'placeprep': {
     title: 'PlacePrep Case Study — Full-Stack Placement Readiness Platform | Mohanavelan S',
     description: 'Production placement prep platform built with Java 21 LTS, Spring Boot, React 19, JWT security, and AI-driven skill gap assessment core.',
-    ogImage: `${BASE_URL}/assets/placeprep.png`,
+    ogImage: `${BASE_URL}/assets/placeprep.jpg`,
     ogImageAlt: 'PlacePrep Platform Architecture and Case Study',
     softwareApplication: {
       name: 'PlacePrep',

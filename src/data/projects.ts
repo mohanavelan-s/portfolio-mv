@@ -126,7 +126,7 @@ export const PROJECTS: ProjectItem[] = [
     period: '2024 — 2025',
     status: 'Production Deployed',
     role: 'Full-Stack Developer',
-    heroImage: '/assets/placeprep.png',
+    heroImage: '/assets/placeprep.jpg',
     secondaryImage: '/assets/placerep-process.png',
     aspectRatio: '1768/889',
     liveUrl: 'https://placeprep.mvdev.in',
