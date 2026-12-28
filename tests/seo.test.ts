@@ -262,4 +262,28 @@ describe('Technical SEO & Google Indexing Signals', () => {
       expect(callremindHtml).toContain('Android 7.0+');
     });
   });
+
+  describe('6. Project Live & Source Code Link Integrity', () => {
+    it('ensures no project has liveUrl equal to githubUrl or a bare GitHub profile URL', () => {
+      for (const project of PROJECTS) {
+        expect(project.githubUrl).toMatch(/^https:\/\/github\.com\/mohanavelan-s\/[^/]+$/);
+        if (project.liveUrl) {
+          expect(project.liveUrl).not.toBe(project.githubUrl);
+          if (project.id !== 'callremind') {
+            expect(project.liveUrl).not.toMatch(/^https:\/\/github\.com\//);
+          }
+        }
+      }
+    });
+
+    it('confirms expected repositories and live URLs across all 9 projects', () => {
+      const byId = Object.fromEntries(PROJECTS.map((p) => [p.id, p]));
+      expect(byId['streak'].liveUrl).toBe('');
+      expect(byId['streak'].githubUrl).toBe('https://github.com/mohanavelan-s/streak');
+      expect(byId['zero-hour'].liveUrl).toBe('');
+      expect(byId['zero-hour'].githubUrl).toBe('https://github.com/mohanavelan-s/spot-registration');
+      expect(byId['ai-ml'].liveUrl).toBe('');
+      expect(byId['ai-ml'].githubUrl).toBe('https://github.com/mohanavelan-s/emotion-sentiment-analysis');
+    });
+  });
 });

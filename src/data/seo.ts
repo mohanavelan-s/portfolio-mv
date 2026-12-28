@@ -284,7 +284,7 @@ export const PROJECT_SEO_CONFIGS: Record<string, {
       name: 'LexGuard AI',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
-      applicationUrl: 'https://github.com/mohanavelan-s/lexguard-ai'
+      applicationUrl: 'https://lexguard-ai.mvdev.in'
     }
   },
   'spot-registration': {
@@ -296,7 +296,7 @@ export const PROJECT_SEO_CONFIGS: Record<string, {
       name: 'Spot Registration',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
-      applicationUrl: 'https://spot-registration.vercel.app'
+      applicationUrl: 'https://spot-registration.mvdev.in'
     }
   },
   'callremind': {
@@ -356,7 +356,7 @@ export const PROJECT_SEO_CONFIGS: Record<string, {
       name: 'Streak',
       applicationCategory: 'ProductivityApplication',
       operatingSystem: 'Web',
-      applicationUrl: 'https://github.com/mohanavelan-s'
+      applicationUrl: 'https://github.com/mohanavelan-s/streak'
     }
   },
   'ai-ml': {
