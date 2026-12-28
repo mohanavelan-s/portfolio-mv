@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { motion } from 'motion/react';
 import { RouteMeta, Link } from '../router';
 import { CORE_PAGES_SEO } from '../data/seo';
-import { Mail, Linkedin, Github, Instagram, MapPin, Copy, Check, ArrowRight, Send, AlertCircle, Loader2 } from 'lucide-react';
+import { Mail, Linkedin, Github, MapPin, Copy, Check, ArrowRight, Send, AlertCircle, Loader2 } from 'lucide-react';
 
 export const ContactPage: React.FC = () => {
   const [copyStatus, setCopyStatus] = useState<'idle' | 'copied' | 'error'>('idle');
@@ -325,22 +325,6 @@ export const ContactPage: React.FC = () => {
                   <div>
                     <span className="text-[14px] font-bold text-[#292828] block">LinkedIn</span>
                     <span className="text-[11px] text-[#777]">linkedin.com/in/mohanavelan-s</span>
-                  </div>
-                </div>
-                <ArrowRight className="w-4 h-4 text-[#888] group-hover:translate-x-1 transition-transform" />
-              </a>
-
-              <a
-                href="https://instagram.com/zero._mv._"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-4 rounded-xl bg-white border border-black/[0.05] hover:border-black/[0.15] transition-all flex items-center justify-between group"
-              >
-                <div className="flex items-center gap-3">
-                  <Instagram className="w-5 h-5 text-[#292828]" />
-                  <div>
-                    <span className="text-[14px] font-bold text-[#292828] block">Instagram</span>
-                    <span className="text-[11px] text-[#777]">zero._mv._</span>
                   </div>
                 </div>
                 <ArrowRight className="w-4 h-4 text-[#888] group-hover:translate-x-1 transition-transform" />

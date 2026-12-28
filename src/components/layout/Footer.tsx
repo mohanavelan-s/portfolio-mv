@@ -145,16 +145,6 @@ export const Footer: React.FC<FooterProps> = ({ minimal = false }) => {
                     Email ↗
                   </a>
                 </li>
-                <li>
-                  <a
-                    href="https://instagram.com/zero._mv._"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#444] hover:text-[#292828] transition-colors"
-                  >
-                    Instagram (zero._mv._) ↗
-                  </a>
-                </li>
               </ul>
             </div>
           </div>
@@ -186,15 +176,6 @@ export const Footer: React.FC<FooterProps> = ({ minimal = false }) => {
             className="hover:text-[#292828] transition-colors"
           >
             linkedin.com/in/mohanavelan-s
-          </a>
-          <span>·</span>
-          <a
-            href="https://instagram.com/zero._mv._"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-[#292828] transition-colors"
-          >
-            zero._mv._
           </a>
         </div>
       </div>

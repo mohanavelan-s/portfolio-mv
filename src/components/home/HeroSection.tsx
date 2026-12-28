@@ -121,15 +121,6 @@ export const HeroSection: React.FC = () => {
           >
             linkedin.com/in/mohanavelan-s ↗
           </a>
-          <span>·</span>
-          <a
-            href="https://instagram.com/zero._mv._"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-[#292828] transition-colors font-mono"
-          >
-            zero._mv._ ↗
-          </a>
         </div>
       </div>
     </motion.section>

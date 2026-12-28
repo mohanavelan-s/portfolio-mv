@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Mail, Linkedin, Github, Instagram, MapPin, Copy, Check } from 'lucide-react';
+import { ArrowRight, Mail, Linkedin, Github, MapPin, Copy, Check } from 'lucide-react';
 import { Link } from '../../router';
 
 export const ContactSection: React.FC = () => {
@@ -161,18 +161,6 @@ export const ContactSection: React.FC = () => {
             >
               <Linkedin className="w-4 h-4" />
               <span>linkedin.com/in/mohanavelan-s ↗</span>
-            </a>
-
-            <span className="text-[#ccc] hidden sm:inline">·</span>
-
-            <a
-              href="https://instagram.com/zero._mv._"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[#333] hover:text-black transition-colors font-medium"
-            >
-              <Instagram className="w-4 h-4" />
-              <span>zero._mv._ ↗</span>
             </a>
 
             <span className="text-[#ccc] hidden sm:inline">·</span>

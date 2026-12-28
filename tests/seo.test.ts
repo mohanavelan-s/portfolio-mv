@@ -243,11 +243,12 @@ describe('Technical SEO & Google Indexing Signals', () => {
       expect(canonicals.size).toBe(5); // Checked 5 sample routes directly
     });
 
-    it('verifies Person schema contains verified social profile links', () => {
+    it('verifies Person schema contains verified social profile links and excludes Instagram', () => {
       const homeHtml = fs.readFileSync(path.join(DIST_DIR, 'index.html'), 'utf-8');
       expect(homeHtml).toContain('https://github.com/mohanavelan-s');
       expect(homeHtml).toContain('https://linkedin.com/in/mohanavelan-s');
-      expect(homeHtml).toContain('https://instagram.com/zero._mv._');
+      expect(homeHtml.toLowerCase()).not.toContain('instagram');
+      expect(homeHtml.toLowerCase()).not.toContain('zero._mv');
     });
 
     it('verifies SoftwareApplication schema for verified applications', () => {

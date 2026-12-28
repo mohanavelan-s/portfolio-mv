@@ -65,7 +65,6 @@ export const HeroSection: React.FC = () => {
           { text: 'github.com/mohanavelan-s', href: 'https://github.com/mohanavelan-s' },
           'B.Tech AI & Data Science',
           { text: 'linkedin.com/in/mohanavelan-s', href: 'https://linkedin.com/in/mohanavelan-s' },
-          { text: 'zero._mv._', href: 'https://instagram.com/zero._mv._' },
         ]}
       />
     </motion.section>

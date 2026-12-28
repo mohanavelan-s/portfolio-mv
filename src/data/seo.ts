@@ -31,8 +31,7 @@ export const PERSON_SCHEMA = {
   description: 'AI & Data Science engineering student building software products, full-stack systems, Android applications, and AI-powered tools.',
   sameAs: [
     'https://github.com/mohanavelan-s',
-    'https://linkedin.com/in/mohanavelan-s',
-    'https://instagram.com/zero._mv._'
+    'https://linkedin.com/in/mohanavelan-s'
   ],
   knowsAbout: [
     'Artificial Intelligence',
